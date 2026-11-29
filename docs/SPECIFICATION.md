@@ -2,7 +2,7 @@
 
 | Item | Value |
 |---|---|
-| Document version | 1.4 |
+| Document version | 1.5 |
 | Date | 2026-11-23 |
 | Applies to | `main` branch of `ponyokosuke/asean_stock_hub` (after PR #3) |
 | Live app | https://aseanstockapp-analysis.streamlit.app/ |
@@ -507,3 +507,4 @@ Priority: **H** = affects correctness of the deliverable; **M** = affects usabil
 | 1.2 | 2026-11-23 | LEAP coverage: the build probes `03001`–`03199` directly (42 LEAP companies instead of 3). Default MY list rebuilt (141 codes). |
 | 1.3 | 2026-11-25 | Bursa check of the MY list by Elaine: markets and Bursa sectors of 141 companies in `data/official/MY.csv` (29 moved from ACE to Main); 34 removed from the default MY list (107 left). Sector Search shows unchecked companies as "Not checked" in Official mode. |
 | 1.4 | 2026-11-26 | Fix: Market / Board and Bursa sector were taken from the 24-hour data cache, so the 1.3 corrections did not show; they are now recomputed on every run. 33 companies added to the MY list (140), names added to `data/official/MY.csv` (174 rows), and companies without Yahoo data are kept as rows with blank figures. |
+| 1.5 | 2026-11-29 | DGB Asia (0152) and Evd (0174) corrected from Main to ACE, as confirmed by Elaine. |
