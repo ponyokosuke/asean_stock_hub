@@ -118,7 +118,7 @@ In the left sidebar, under **Target Country**, click the country, e.g. **Malaysi
 
 **B. Use the default list**
 
-- Tick **"Use default list for MY (140 codes)"**. The number of codes is shown on the box.
+- Tick **"Use default list for MY (135 codes)"**. The number of codes is shown on the box.
 - To see which companies are in it, open **📋 Default List** in the left sidebar.
 - If a country has no default list, the box says **"Not registered ⚠️"** and can't be ticked.
 - To change a default list permanently, ask Kosuke. Changes made inside the app are not saved.
@@ -127,7 +127,7 @@ If you both upload a file **and** tick the default list, the **uploaded file is 
 
 ### Step 3 — Start
 
-Click **Start Analysis 🚀**. A progress bar shows "Fetching Financial Data (5/140): 0097.KL…".
+Click **Start Analysis 🚀**. A progress bar shows "Fetching Financial Data (5/135): 0097.KL…".
 
 > ⏱ **How long does it take?** About **3–6 seconds per company**, plus a short AI step at the end. 10 companies take about 1 minute; 130 companies take about 10–15 minutes.
 >
