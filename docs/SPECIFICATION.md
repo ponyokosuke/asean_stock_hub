@@ -2,7 +2,7 @@
 
 | Item | Value |
 |---|---|
-| Document version | 1.5 |
+| Document version | 1.6 |
 | Date | 2026-11-23 |
 | Applies to | `main` branch of `ponyokosuke/asean_stock_hub` (after PR #3) |
 | Live app | https://aseanstockapp-analysis.streamlit.app/ |
@@ -100,7 +100,7 @@ Out of scope:
 | Country | Code | Suffix | Currency label | Sector master | Default list |
 |---|---|---|---|---|---|
 | Singapore | SG | `.SI` | SGD | Yes (537) | Yes (70 codes, curated IT list) |
-| Malaysia | MY | `.KL` | MYR | Yes (about 1,120) | Yes (140 codes, checked against Bursa) |
+| Malaysia | MY | `.KL` | MYR | Yes (about 1,120) | Yes (135 codes, checked against Bursa) |
 | Thailand | TH | `.BK` | THB | Yes (1,497) | No |
 | Indonesia | ID | `.JK` | IDR | Yes (838) | No |
 | Philippines | PH | `.PS` | PHP | **No** (not covered by the Yahoo screener) | No |
@@ -462,7 +462,7 @@ Priority: **H** = affects correctness of the deliverable; **M** = affects usabil
 |---|---|---|---|
 | COV-1 | M | No sector master for PH and VN (Yahoo screener does not cover them). Yahoo's VN data quality has not been checked. | Find an alternative list source, or document "upload only". |
 | COV-3 | L | **Mostly resolved in 1.2:** the build probes LEAP codes directly, adding 39 LEAP companies the screener missed (42 in total). A few LEAP tickers have no Yahoo data at all, e.g. `03008.KL` SL Innovation Capital and `03036.KL` Redplanet. | Check the LEAP list against Bursa quarterly. Companies without Yahoo data need another source for their financials. |
-| COV-2 | L | Default lists exist only for SG and MY. **MY curated in 1.3–1.4:** the 141 Yahoo "Technology" companies were checked against Bursa and 34 removed (1.3); 33 companies from the team's earlier MY list were added (1.4), giving 140. | Keep the list in step with the team's checks. |
+| COV-2 | L | Default lists exist only for SG and MY. **MY curated in 1.3–1.4:** the 141 Yahoo "Technology" companies were checked against Bursa and 34 removed (1.3); 33 companies from the team's earlier MY list were added (1.4), giving 140; 5 non-Technology companies removed after Elaine's review (1.6), giving 135. | Keep the list in step with the team's checks. |
 
 ### 14.3 Usability and reliability
 
@@ -508,3 +508,4 @@ Priority: **H** = affects correctness of the deliverable; **M** = affects usabil
 | 1.3 | 2026-11-25 | Bursa check of the MY list by Elaine: markets and Bursa sectors of 141 companies in `data/official/MY.csv` (29 moved from ACE to Main); 34 removed from the default MY list (107 left). Sector Search shows unchecked companies as "Not checked" in Official mode. |
 | 1.4 | 2026-11-26 | Fix: Market / Board and Bursa sector were taken from the 24-hour data cache, so the 1.3 corrections did not show; they are now recomputed on every run. 33 companies added to the MY list (140), names added to `data/official/MY.csv` (174 rows), and companies without Yahoo data are kept as rows with blank figures. |
 | 1.5 | 2026-11-29 | DGB Asia (0152) and Evd (0174) corrected from Main to ACE, as confirmed by Elaine. |
+| 1.6 | 2026-11-30 | 5 non-Technology companies removed from the default MY list after Elaine's review (Hextar Capital 0035, Salutica 0183, Crest Group 0323, Aurelius Technologies 5302, WaveFront 8176), giving 135. |
