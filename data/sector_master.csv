@@ -894,7 +894,6 @@ MY,5136.KL,Hextar Technologies Solutions Berhad,Basic Materials,KLS
 MY,5143.KL,Luxchem Corporation Berhad,Basic Materials,KLS
 MY,5147.KL,Samchem Holdings Berhad,Basic Materials,KLS
 MY,5151.KL,Hextar Global Berhad,Basic Materials,KLS
-MY,5165.KL,DFCITY Group Berhad,Basic Materials,KLS
 MY,5168.KL,Hartalega Holdings Berhad,Basic Materials,KLS
 MY,5183.KL,PETRONAS Chemicals Group Berhad,Basic Materials,KLS
 MY,5192.KL,EC Excel Holdings Berhad,Basic Materials,KLS
@@ -903,6 +902,7 @@ MY,5232.KL,Leon Fuat Berhad,Basic Materials,KLS
 MY,5273.KL,Chin Hin Group Berhad,Basic Materials,KLS
 MY,5284.KL,Lotte Chemical Titan Holding Berhad,Basic Materials,KLS
 MY,5289.KL,Techbond Group Berhad,Basic Materials,KLS
+MY,5298.KL,OM Materials Holdings Limited,Basic Materials,KLS
 MY,5308.KL,Seng Fong Holdings Berhad,Basic Materials,KLS
 MY,5330.KL,TMK Chemical Bhd,Basic Materials,KLS
 MY,5331.KL,Pantech Global Berhad,Basic Materials,KLS
@@ -1072,7 +1072,6 @@ MY,5657.KL,Parkson Holdings Berhad,Consumer Cyclical,KLS
 MY,5738.KL,Country Heights Holdings Berhad,Consumer Cyclical,KLS
 MY,5983.KL,MBM Resources Berhad,Consumer Cyclical,KLS
 MY,6068.KL,PCCS Group Berhad,Consumer Cyclical,KLS
-MY,6297.KL,Box-Pak (Malaysia) Bhd.,Consumer Cyclical,KLS
 MY,6351.KL,Amway (Malaysia) Holdings Berhad,Consumer Cyclical,KLS
 MY,6599.KL,Aeon Co. (M) Bhd.,Consumer Cyclical,KLS
 MY,6939.KL,Fiamma Holdings Berhad,Consumer Cyclical,KLS
@@ -1087,6 +1086,7 @@ MY,7080.KL,Permaju Industries Berhad,Consumer Cyclical,KLS
 MY,7087.KL,Magni-Tech Industries Berhad,Consumer Cyclical,KLS
 MY,7088.KL,Poh Huat Resources Holdings Berhad,Consumer Cyclical,KLS
 MY,7089.KL,Lii Hen Industries Bhd,Consumer Cyclical,KLS
+MY,7094.KL,Eurospan Holdings Berhad,Consumer Cyclical,KLS
 MY,7096.KL,Joe Holding Berhad,Consumer Cyclical,KLS
 MY,7114.KL,D'nonce Technology Bhd.,Consumer Cyclical,KLS
 MY,7131.KL,Land 33 Berhad,Consumer Cyclical,KLS
@@ -1104,7 +1104,6 @@ MY,7209.KL,Cheetah Holdings Berhad,Consumer Cyclical,KLS
 MY,7211.KL,TAFI Industries Berhad,Consumer Cyclical,KLS
 MY,7215.KL,Ni Hsin Group Berhad,Consumer Cyclical,KLS
 MY,7230.KL,Tomei Consolidated Berhad,Consumer Cyclical,KLS
-MY,7231.KL,Wellcall Holdings Berhad,Consumer Cyclical,KLS
 MY,7234.KL,Lotus Circular Berhad,Consumer Cyclical,KLS
 MY,7239.KL,Scanwolf Corporation Berhad,Consumer Cyclical,KLS
 MY,7243.KL,Magma Group Berhad,Consumer Cyclical,KLS
@@ -1112,7 +1111,6 @@ MY,7246.KL,Signature International Berhad,Consumer Cyclical,KLS
 MY,7248.KL,SLP Resources Berhad,Consumer Cyclical,KLS
 MY,7285.KL,Tomypak Holdings Berhad,Consumer Cyclical,KLS
 MY,7412.KL,SHH Resources Holdings Berhad,Consumer Cyclical,KLS
-MY,7498.KL,Ralco Corporation Berhad,Consumer Cyclical,KLS
 MY,7722.KL,Asia Brands Berhad,Consumer Cyclical,KLS
 MY,7773.KL,EP Manufacturing Bhd,Consumer Cyclical,KLS
 MY,7811.KL,Sapura Industrial Berhad,Consumer Cyclical,KLS
@@ -1181,6 +1179,7 @@ MY,2089.KL,United Plantations Berhad,Consumer Defensive,KLS
 MY,2135.KL,Gopeng Berhad,Consumer Defensive,KLS
 MY,2291.KL,Genting Plantations Berhad,Consumer Defensive,KLS
 MY,2453.KL,Kluang Rubber Company (Malaya) Berhad,Consumer Defensive,KLS
+MY,2542.KL,"Riverview Rubber Estates, Berhad",Consumer Defensive,KLS
 MY,2569.KL,Sungei Bagan Rubber Company (Malaya) Berhad,Consumer Defensive,KLS
 MY,2593.KL,United Malacca Berhad,Consumer Defensive,KLS
 MY,2658.KL,Ajinomoto (Malaysia) Berhad,Consumer Defensive,KLS
@@ -1248,7 +1247,6 @@ MY,7128.KL,CAM Resources Berhad,Consumer Defensive,KLS
 MY,7134.KL,PWF Corporation Bhd.,Consumer Defensive,KLS
 MY,7167.KL,Able Global Berhad,Consumer Defensive,KLS
 MY,7174.KL,CAB Cakaran Corporation Berhad,Consumer Defensive,KLS
-MY,7176.KL,TPC Plus Berhad,Consumer Defensive,KLS
 MY,7216.KL,Kawan Food Berhad,Consumer Defensive,KLS
 MY,7237.KL,Power Root Berhad,Consumer Defensive,KLS
 MY,7252.KL,Teo Seng Capital Berhad,Consumer Defensive,KLS
@@ -1352,7 +1350,6 @@ MY,03023.KL,Smile-Link Healthcare Global Berhad,Healthcare,KLS
 MY,0303.KL,Alpha IVF Group Berhad,Healthcare,KLS
 MY,03033.KL,Supergenics Berhad,Healthcare,KLS
 MY,0329.KL,Metro Healthcare Berhad,Healthcare,KLS
-MY,0332.KL,Topvision Eye Specialist Berhad,Healthcare,KLS
 MY,0363.KL,PMCK Berhad,Healthcare,KLS
 MY,5079.KL,One Glove Group Berhad,Healthcare,KLS
 MY,5225.KL,IHH Healthcare Berhad,Healthcare,KLS
@@ -1414,6 +1411,7 @@ MY,0191.KL,Cabnet Holdings Berhad,Industrials,KLS
 MY,0192.KL,Inta Bina Group Berhad,Industrials,KLS
 MY,0193.KL,Kinergy Advancement Berhad,Industrials,KLS
 MY,0198.KL,GDB Holdings Berhad,Industrials,KLS
+MY,0199.KL,Tri-Mode System (M) Berhad,Industrials,KLS
 MY,0207.KL,Mestron Holdings Berhad,Industrials,KLS
 MY,0208.KL,Greatech Technology Berhad,Industrials,KLS
 MY,0209.KL,Aimflex Berhad,Industrials,KLS
@@ -1537,7 +1535,6 @@ MY,5099.KL,Capital A Berhad,Industrials,KLS
 MY,5104.KL,Citra Nusa Holdings Berhad,Industrials,KLS
 MY,5107.KL,IQ Group Holdings Berhad,Industrials,KLS
 MY,5129.KL,Melati Ehsan Holdings Berhad,Industrials,KLS
-MY,5134.KL,Southern Acids (M) Berhad,Industrials,KLS
 MY,5140.KL,TASCO Berhad,Industrials,KLS
 MY,5145.KL,Sealink International Berhad,Industrials,KLS
 MY,5149.KL,TAS Offshore Berhad,Industrials,KLS
@@ -1634,6 +1631,7 @@ MY,7218.KL,Arka Berhad,Industrials,KLS
 MY,7221.KL,BSL Corporation Berhad,Industrials,KLS
 MY,7225.KL,P.A. Resources Berhad,Industrials,KLS
 MY,7229.KL,Favelle Favco Berhad,Industrials,KLS
+MY,7231.KL,Wellcall Holdings Berhad,Industrials,KLS
 MY,7232.KL,Resintech Berhad,Industrials,KLS
 MY,7233.KL,Dufu Technology Corp. Berhad,Industrials,KLS
 MY,7235.KL,Superlon Holdings Berhad,Industrials,KLS
@@ -1888,7 +1886,7 @@ MY,0477.KL,EcoSys (Malaysia) Berhad,Technology,KLS
 MY,0479.KL,RedPlanet Berhad,Technology,KLS
 MY,0482.KL,MyDCD Berhad,Technology,KLS
 MY,0483.KL,IMPACT,Technology,KLS
-MY,0486.KL,,Technology,KLS
+MY,0486.KL,Emits Berhad,Technology,KLS
 MY,3247.KL,GUH Holdings Berhad,Technology,KLS
 MY,3514.KL,Marco Holdings Berhad,Technology,KLS
 MY,3867.KL,Malaysian Pacific Industries Berhad,Technology,KLS
@@ -1931,6 +1929,7 @@ MY,9377.KL,FSBM Holdings Berhad,Technology,KLS
 MY,9393.KL,Industronics Berhad,Technology,KLS
 MY,03009.KL,Seers Bhd,Unknown,KLS
 MY,03058.KL,Total Dynamic Holdings Berhad,Unknown,KLS
+MY,0840EB.KL,,Unknown,KLS
 MY,7108PA.KL,PERDANA-PA,Unknown,KLS
 MY,8877R1.KL,EKOVEST-R1,Unknown,KLS
 MY,0318.KL,Elridge Energy Holdings Berhad,Utilities,KLS
@@ -1957,7 +1956,6 @@ SG,5TP.SI,CNMC Goldmine Holdings Limited,Basic Materials,SES
 SG,5WV.SI,AsiaPhos Limited,Basic Materials,SES
 SG,A55.SI,Asia Enterprises Holding Limited,Basic Materials,SES
 SG,A7RU.SI,Keppel Infrastructure Trust,Basic Materials,SES
-SG,AWG.SI,Ascent Bridge Limited,Basic Materials,SES
 SG,BAZ.SI,Lion Asiapac Limited,Basic Materials,SES
 SG,BEC.SI,BRC Asia Limited,Basic Materials,SES
 SG,BEI.SI,LHT Holdings Limited,Basic Materials,SES
@@ -1988,8 +1986,10 @@ SG,E27.SI,The Place Holdings Limited,Communication Services,SES
 SG,GEH.SI,Goodwill Entertainment Holding Limited,Communication Services,SES
 SG,HTCD.SI,Tencent Holdings Limited,Communication Services,SES
 SG,S7OU.SI,Asian Pay Television Trust,Communication Services,SES
+SG,SEJ.SI,NoonTalk Media Limited,Communication Services,SES
 SG,T41.SI,TeleChoice International Limited,Communication Services,SES
 SG,TADD.SI,Advanced Info Service Public Company Limited,Communication Services,SES
+SG,WKS.SI,Winking Studios Limited,Communication Services,SES
 SG,Z74.SI,Singapore Telecommunications Limited,Communication Services,SES
 SG,Z77.SI,Singapore Telecommunications Limited,Communication Services,SES
 SG,1A0.SI,Katrina Group Ltd.,Consumer Cyclical,SES
@@ -1999,12 +1999,12 @@ SG,1F2.SI,Union Gas Holdings Limited,Consumer Cyclical,SES
 SG,1H8.SI,LY Corporation Limited,Consumer Cyclical,SES
 SG,42L.SI,Taka Jewellery Holdings Limited,Consumer Cyclical,SES
 SG,42R.SI,Jumbo Group Limited,Consumer Cyclical,SES
-SG,43A.SI,Octopus (APAC) Holdings Limited,Consumer Cyclical,SES
 SG,504.SI,HS Optimus Holdings Limited,Consumer Cyclical,SES
 SG,533.SI,ABR Holdings Limited,Consumer Cyclical,SES
 SG,543.SI,Noel Gifts International Ltd,Consumer Cyclical,SES
 SG,5AI.SI,H2G Green Limited,Consumer Cyclical,SES
 SG,5DO.SI,Sakae Holdings Ltd.,Consumer Cyclical,SES
+SG,5EF.SI,Adventus Holdings Limited,Consumer Cyclical,SES
 SG,5G1.SI,EuroSports Global Limited,Consumer Cyclical,SES
 SG,5HH.SI,Prospera Global Limited,Consumer Cyclical,SES
 SG,5JK.SI,Hiap Hoe Limited,Consumer Cyclical,SES
@@ -2026,7 +2026,6 @@ SG,B58.SI,Banyan Tree Holdings Limited,Consumer Cyclical,SES
 SG,BHU.SI,SUTL Enterprise Limited,Consumer Cyclical,SES
 SG,BJZ.SI,Koda Ltd,Consumer Cyclical,SES
 SG,BPF.SI,YHI International Limited,Consumer Cyclical,SES
-SG,C04.SI,Casa Holdings Limited,Consumer Cyclical,SES
 SG,C41.SI,Cortina Holdings Limited,Consumer Cyclical,SES
 SG,DM0.SI,PSC Corporation Ltd.,Consumer Cyclical,SES
 SG,F10.SI,F J Benjamin Holdings Ltd,Consumer Cyclical,SES
@@ -2041,7 +2040,6 @@ SG,HJDD.SI,"JD.com, Inc.",Consumer Cyclical,SES
 SG,HLPD.SI,"Laopu Gold Co., Ltd.",Consumer Cyclical,SES
 SG,HYDD.SI,BYD Company Limited,Consumer Cyclical,SES
 SG,M01.SI,Metro Holdings Limited,Consumer Cyclical,SES
-SG,N08.SI,New Toyo International Holdings Ltd,Consumer Cyclical,SES
 SG,NIO.SI,NIO Inc.,Consumer Cyclical,SES
 SG,O08.SI,Ossia International Limited,Consumer Cyclical,SES
 SG,O9E.SI,Parkson Retail Asia Limited,Consumer Cyclical,SES
@@ -2060,11 +2058,13 @@ SG,WJP.SI,VICOM Ltd,Consumer Cyclical,SES
 SG,WNH.SI,Autagco Ltd.,Consumer Cyclical,SES
 SG,1C0.SI,Emerging Towns & Cities Singapore Ltd.,Consumer Defensive,SES
 SG,42W.SI,Zixin Group Holdings Limited,Consumer Defensive,SES
+SG,43A.SI,Octopus (APAC) Holdings Limited,Consumer Defensive,SES
 SG,579.SI,Oceanus Group Limited,Consumer Defensive,SES
 SG,5EG.SI,Zhongxin Fruit and Juice Limited,Consumer Defensive,SES
 SG,5EV.SI,Hosen Group Ltd.,Consumer Defensive,SES
 SG,5JS.SI,Indofood Agri Resources Ltd.,Consumer Defensive,SES
 SG,AAJ.SI,Sunmoon Food Company Limited,Consumer Defensive,SES
+SG,BAC.SI,Camsing Healthcare Limited,Consumer Defensive,SES
 SG,BEW.SI,JB Foods Limited,Consumer Defensive,SES
 SG,BKV.SI,China Shenshan Orchard Holdings Co. Ltd.,Consumer Defensive,SES
 SG,BNE.SI,Kencana Agri Limited,Consumer Defensive,SES
@@ -2079,9 +2079,9 @@ SG,F34.SI,Wilmar International Limited,Consumer Defensive,SES
 SG,F99.SI,"Fraser and Neave, Limited",Consumer Defensive,SES
 SG,IICD.SI,PT Indofood CBP Sukses Makmur Tbk,Consumer Defensive,SES
 SG,K03.SI,Khong Guan Limited,Consumer Defensive,SES
+SG,LGH.SI,Leong Guan Holdings Limited,Consumer Defensive,SES
 SG,MV4.SI,Mewah International Inc.,Consumer Defensive,SES
 SG,NR7.SI,Raffles Education Limited,Consumer Defensive,SES
-SG,OTS.SI,OTS Holdings Limited,Consumer Defensive,SES
 SG,OV8.SI,Sheng Siong Group Ltd,Consumer Defensive,SES
 SG,P34.SI,Delfi Limited,Consumer Defensive,SES
 SG,P74.SI,Shengrong Holding Ltd.,Consumer Defensive,SES
@@ -2100,11 +2100,9 @@ SG,5AU.SI,AP Oil International Limited,Energy,SES
 SG,5E2.SI,Seatrium Limited,Energy,SES
 SG,5G2.SI,Kim Heng Limited,Energy,SES
 SG,5NF.SI,Mencast Holdings Ltd.,Energy,SES
-SG,5OQ.SI,TEHO International Inc Ltd.,Energy,SES
 SG,5WH.SI,Rex International Holding Limited,Energy,SES
 SG,BDU.SI,Federal International (2000) Ltd,Energy,SES
 SG,BEZ.SI,Beng Kuang Marine Limited,Energy,SES
-SG,BLZ.SI,Advanced Holdings Ltd.,Energy,SES
 SG,BTP.SI,Baker Technology Limited,Energy,SES
 SG,C13.SI,CH Offshore Ltd.,Energy,SES
 SG,C9Q.SI,Sinostar PEC Holdings Limited,Energy,SES
@@ -2152,7 +2150,6 @@ SG,546.SI,Medtecs International Corporation Limited,Healthcare,SES
 SG,569.SI,Vicplas International Ltd,Healthcare,SES
 SG,584.SI,AJJ Medtech Holdings Limited,Healthcare,SES
 SG,5DX.SI,Meta Health Limited,Healthcare,SES
-SG,5RE.SI,Asia Vets Holdings Ltd.,Healthcare,SES
 SG,5WA.SI,OUE Healthcare Limited,Healthcare,SES
 SG,8K7.SI,UG Healthcare Corporation Limited,Healthcare,SES
 SG,8YY.SI,Embracing Future Holdings Limited,Healthcare,SES
@@ -2173,6 +2170,7 @@ SG,QC7.SI,Q & M Dental Group (Singapore) Limited,Healthcare,SES
 SG,QZG.SI,Accrelist Ltd.,Healthcare,SES
 SG,T14.SI,Tianjin Pharmaceutical Da Ren Tang Group Corporation Limited,Healthcare,SES
 SG,ULG.SI,UltraGreen.ai Limited,Healthcare,SES
+SG,V8Y.SI,Quantum Healthcare Limited,Healthcare,SES
 SG,Z4D.SI,Medi Lifestyle Limited,Healthcare,SES
 SG,1A1.SI,Wong Fong Industries Limited,Industrials,SES
 SG,1B6.SI,Ocean Sky International Limited,Industrials,SES
@@ -2192,7 +2190,6 @@ SG,500.SI,Tai Sin Electric Limited,Industrials,SES
 SG,508.SI,Fuji Offset Plates Manufacturing Ltd,Industrials,SES
 SG,53W.SI,Attika Group Ltd.,Industrials,SES
 SG,554.SI,King Wan Corporation Limited,Industrials,SES
-SG,566.SI,SHS Holdings Ltd.,Industrials,SES
 SG,570.SI,Abundante Limited,Industrials,SES
 SG,583.SI,Progen Holdings Ltd,Industrials,SES
 SG,595.SI,GKE Corporation Limited,Industrials,SES
@@ -2204,10 +2201,12 @@ SG,5FW.SI,Acesian Partners Limited,Industrials,SES
 SG,5G9.SI,Tritech Group Limited,Industrials,SES
 SG,5GZ.SI,HGH Holdings Ltd.,Industrials,SES
 SG,5HV.SI,Koh Brothers Eco Engineering Limited,Industrials,SES
+SG,5IF.SI,Natural Cool Holdings Limited,Industrials,SES
 SG,5LY.SI,Marco Polo Marine Ltd.,Industrials,SES
 SG,5MZ.SI,Kingsmen Creatives Ltd.,Industrials,SES
 SG,5NV.SI,Chasen Holdings Limited,Industrials,SES
 SG,5PO.SI,Hiap Tong Corporation Ltd.,Industrials,SES
+SG,5RC.SI,ES Group (Holdings) Limited,Industrials,SES
 SG,5TT.SI,Keong Hong Holdings Limited,Industrials,SES
 SG,5UL.SI,Atlantic Navigation Holdings (Singapore) Limited,Industrials,SES
 SG,5VP.SI,GDS Global Limited,Industrials,SES
@@ -2307,7 +2306,6 @@ SG,41O.SI,LHN Limited,Real Estate,SES
 SG,581.SI,Sunrise Shares Holdings Ltd.,Real Estate,SES
 SG,5AE.SI,Pollux Properties Ltd.,Real Estate,SES
 SG,5DM.SI,Ying Li International Real Estate Limited,Real Estate,SES
-SG,5F4.SI,Figtree Holdings Limited,Real Estate,SES
 SG,5I1.SI,KOP Limited,Real Estate,SES
 SG,5IC.SI,Sing Holdings Limited,Real Estate,SES
 SG,5PC.SI,Goodland Group Limited,Real Estate,SES
@@ -2319,7 +2317,6 @@ SG,9SY.SI,$ Astaka Hldgs,Real Estate,SES
 SG,A17U.SI,CapitaLand Ascendas REIT,Real Estate,SES
 SG,ADN.SI,First Sponsor Group Limited,Real Estate,SES
 SG,AJBU.SI,Keppel DC REIT,Real Estate,SES
-SG,AOF.SI,Amplefield Limited,Real Estate,SES
 SG,AU8U.SI,CapitaLand China Trust,Real Estate,SES
 SG,AW9U.SI,First Real Estate Investment Trust,Real Estate,SES
 SG,AZA.SI,IPC Corporation Ltd,Real Estate,SES
@@ -2458,11 +2455,11 @@ SG,UTSD.SI,Taiwan Semiconductor Manufacturing Company Limited,Unknown,SES
 SG,5CR.SI,Asiatic Group (Holdings) Limited,Utilities,SES
 SG,5GD.SI,Sunpower Group Ltd.,Utilities,SES
 SG,5IG.SI,Gallant Venture Ltd.,Utilities,SES
-SG,AJ2.SI,Ouhua Energy Holdings Limited,Utilities,SES
 SG,BHK.SI,SIIC Environment Holdings Ltd.,Utilities,SES
 SG,BWM.SI,Zheneng Jinjiang Environment Holding Company Limited,Utilities,SES
 SG,L02.SI,Metis Energy Limited,Utilities,SES
 SG,SEG.SI,Concord New Energy Group Limited,Utilities,SES
+SG,TGUD.SI,Gulf Development Public Company Limited,Utilities,SES
 SG,TWL.SI,Memiontec Holdings Ltd.,Utilities,SES
 SG,U96.SI,Sembcorp Industries Ltd,Utilities,SES
 SG,U9E.SI,China Everbright Water Limited,Utilities,SES
@@ -2685,7 +2682,6 @@ TH,MOSHI.BK,Moshi Moshi Retail Corporation Public Company Limited,Consumer Cycli
 TH,MOTHER.BK,Mother Marketing Public Company Limited,Consumer Cyclical,SET
 TH,MRDIYT.BK,MR. D.I.Y. Holding (Thailand) Public Company Limited,Consumer Cyclical,SET
 TH,MTW.BK,Make To Win Holding Public Company Limited,Consumer Cyclical,SET
-TH,MUD.BK,Mud & Hound Public Company Limited,Consumer Cyclical,SET
 TH,MWG11.BK,Mobile World Investment Corporation,Consumer Cyclical,SET
 TH,NC.BK,Newcity (Bangkok) Public Company Limited,Consumer Cyclical,SET
 TH,NDR.BK,N.D. Rubber Public Company Limited,Consumer Cyclical,SET
@@ -2820,7 +2816,6 @@ TH,NSL.BK,NSL Foods Public Company Limited,Consumer Defensive,SET
 TH,NTF.BK,NTF Intergroup (Thailand) Public Company Limited,Consumer Defensive,SET
 TH,NUT.BK,Nutrition Profess Public Company Limited,Consumer Defensive,SET
 TH,NV.BK,Nova Organic Public Company Limited,Consumer Defensive,SET
-TH,OCC.BK,O.C.C. Public Company Limited,Consumer Defensive,SET
 TH,OKJ.BK,Pluk Phak Praw Rak Mae Public Company Limited,Consumer Defensive,SET
 TH,OSP.BK,Osotspa Public Company Limited,Consumer Defensive,SET
 TH,PB.BK,President Bakery Public Company Limited,Consumer Defensive,SET
@@ -2982,6 +2977,7 @@ TH,TGH.BK,Thai Group Holdings Public Company Limited,Financial Services,SET
 TH,TH.BK,Tong Hua Holding Public Company Limited,Financial Services,SET
 TH,THANI.BK,Ratchthani Leasing Public Company Limited,Financial Services,SET
 TH,THRE.BK,Thai Reinsurance Public Company Limited,Financial Services,SET
+TH,THREH.BK,Thai Reinsurance Public Company Limited,Financial Services,SET
 TH,THREL.BK,Thaire Life Assurance Public Company Limited,Financial Services,SET
 TH,TIDLOR.BK,Tidlor Holdings Public Company Limited,Financial Services,SET
 TH,TIF1.BK,Thai Industrial Fund 1,Financial Services,SET
@@ -3669,7 +3665,6 @@ TH,KLAC19.BK,KLA Corporation,Unknown,SET
 TH,KLAC23.BK,KLA Corporation,Unknown,SET
 TH,KOREA01.BK,KOREA01_DR KOREA#BLS,Unknown,SET
 TH,KUAISH06.BK,Kuaishou Technology,Unknown,SET
-TH,KUAISH11.BK,KUAISH11_DR KUAISH#KS,Unknown,SET
 TH,KUAISH23.BK,Kuaishou Technology,Unknown,SET
 TH,KUAISH80.BK,Kuaishou Technology,Unknown,SET
 TH,LEU03.BK,Centrus Energy Corp.,Unknown,SET
@@ -3868,7 +3863,6 @@ TH,TER01.BK,"Teradyne, Inc.",Unknown,SET
 TH,TER23.BK,"Teradyne, Inc.",Unknown,SET
 TH,TER80.BK,"Teradyne, Inc.",Unknown,SET
 TH,TFFIF.BK,Thailand Future Fund,Unknown,SET
-TH,THREH.BK,,Unknown,SET
 TH,TME23.BK,Tencent Music Entertainment Group,Unknown,SET
 TH,TNPF.BK,Trinity Freehold and Leasehold Property Fund,Unknown,SET
 TH,TONGFU23.BK,"Tongfu Microelectronics Co.,Ltd",Unknown,SET
