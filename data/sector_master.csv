@@ -1660,7 +1660,6 @@ MY,8443.KL,Hil Industries Berhad,Industrials,KLS
 MY,8524.KL,Taliworks Corporation Berhad,Industrials,KLS
 MY,8567.KL,Salcon Berhad,Industrials,KLS
 MY,8591.KL,Crest Builder Holdings Berhad,Industrials,KLS
-MY,8613.KL,ENRA Group Berhad,Industrials,KLS
 MY,8648.KL,Jasa Kita Berhad,Industrials,KLS
 MY,8702.KL,Texchem Resources Bhd,Industrials,KLS
 MY,8877.KL,Ekovest Berhad,Industrials,KLS
@@ -1927,7 +1926,7 @@ MY,9377.KL,FSBM Holdings Berhad,Technology,KLS
 MY,9393.KL,Industronics Berhad,Technology,KLS
 MY,03009.KL,Seers Bhd,Unknown,KLS
 MY,03058.KL,Total Dynamic Holdings Berhad,Unknown,KLS
-MY,0840EB.KL,,Unknown,KLS
+MY,0840EB.KL,BTCETF-USD,Unknown,KLS
 MY,0318.KL,Elridge Energy Holdings Berhad,Utilities,KLS
 MY,0369.KL,JS Solar Holding Berhad,Utilities,KLS
 MY,3069.KL,Mega First Corporation Berhad,Utilities,KLS
@@ -2046,7 +2045,6 @@ SG,OU8.SI,Centurion Corporation Limited,Consumer Cyclical,SES
 SG,PPC.SI,ProsperCap Corporation Limited,Consumer Cyclical,SES
 SG,RVS.SI,HomesToLife Ltd.,Consumer Cyclical,SES
 SG,S07.SI,Shangri-La Asia Limited,Consumer Cyclical,SES
-SG,S29.SI,Stamford Tyres Corporation Limited,Consumer Cyclical,SES
 SG,S85.SI,Straco Corporation Limited,Consumer Cyclical,SES
 SG,T12.SI,Tat Seng Packaging Group Ltd,Consumer Cyclical,SES
 SG,T15.SI,Tan Chong International Limited,Consumer Cyclical,SES
@@ -2077,7 +2075,6 @@ SG,F03.SI,Food Empire Holdings Limited,Consumer Defensive,SES
 SG,F34.SI,Wilmar International Limited,Consumer Defensive,SES
 SG,F99.SI,"Fraser and Neave, Limited",Consumer Defensive,SES
 SG,IICD.SI,PT Indofood CBP Sukses Makmur Tbk,Consumer Defensive,SES
-SG,K03.SI,Khong Guan Limited,Consumer Defensive,SES
 SG,LGH.SI,Leong Guan Holdings Limited,Consumer Defensive,SES
 SG,MV4.SI,Mewah International Inc.,Consumer Defensive,SES
 SG,NR7.SI,Raffles Education Limited,Consumer Defensive,SES
@@ -3845,7 +3842,7 @@ TH,SPCOM80.BK,SPCOM80_DR SPCOM#KTB,Unknown,SET
 TH,SPENGY80.BK,SPENGY80_DR SPENGY#KTB,Unknown,SET
 TH,SPFIN80.BK,SPFIN80_DR SPFIN#KTB,Unknown,SET
 TH,SPHLTH80.BK,SPHLTH80_DR SPHLTH#KTB,Unknown,SET
-TH,SPICAT26.BK,,Unknown,SET
+TH,SPICAT26.BK,SPICAT26_SPICY CAT F AND B GROU,Unknown,SET
 TH,SPOT06.BK,Spotify Technology S.A.,Unknown,SET
 TH,SPTECH80.BK,SPTECH80_DR SPTECH#KTB,Unknown,SET
 TH,SSPF.BK,Sala @ Sathorn Property Fund,Unknown,SET
