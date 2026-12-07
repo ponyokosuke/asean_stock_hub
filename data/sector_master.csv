@@ -138,6 +138,7 @@ ID,BAIK.JK,PT Bersama Mencapai Puncak Tbk,Consumer Cyclical,JKT
 ID,BAYU.JK,PT Bayu Buana Tbk,Consumer Cyclical,JKT
 ID,BELI.JK,PT Global Digital Niaga Tbk,Consumer Cyclical,JKT
 ID,BELL.JK,PT Trisula Textile Industries Tbk,Consumer Cyclical,JKT
+ID,BIKE.JK,PT Bhineka Inovasi Ketahanan Energi Tbk,Consumer Cyclical,JKT
 ID,BOGA.JK,PT Apollo Global Interactive Tbk,Consumer Cyclical,JKT
 ID,BRAM.JK,PT Indo Kordsa Tbk,Consumer Cyclical,JKT
 ID,BRNA.JK,PT Berlina Tbk,Consumer Cyclical,JKT
@@ -941,6 +942,7 @@ MY,8486.KL,Lion Posim Berhad,Basic Materials,KLS
 MY,8869.KL,Press Metal Aluminium Holdings Berhad,Basic Materials,KLS
 MY,9016.KL,Eksons Corporation Berhad,Basic Materials,KLS
 MY,9083.KL,Kumpulan Jetson Berhad,Basic Materials,KLS
+MY,9199.KL,Lysaght Galvanized Steel Berhad,Basic Materials,KLS
 MY,9237.KL,Sarawak Consolidated Industries Berhad,Basic Materials,KLS
 MY,9326.KL,LB Aluminium Berhad,Basic Materials,KLS
 MY,9423.KL,CWG Holdings Berhad,Basic Materials,KLS
@@ -1118,6 +1120,7 @@ MY,9091.KL,Emico Holdings Berhad,Consumer Cyclical,KLS
 MY,9148.KL,Greater Bay Holdings Berhad,Consumer Cyclical,KLS
 MY,9288.KL,Bonia Corporation Berhad,Consumer Cyclical,KLS
 MY,9369.KL,Teo Guan Lee Corporation Berhad,Consumer Cyclical,KLS
+MY,9407.KL,Paragon Union Berhad,Consumer Cyclical,KLS
 MY,9938.KL,Bright Packaging Industry Berhad,Consumer Cyclical,KLS
 MY,9997.KL,Pensonic Holdings Berhad,Consumer Cyclical,KLS
 MY,0012.KL,Three-A Resources Berhad,Consumer Defensive,KLS
@@ -2054,12 +2057,14 @@ SG,5JS.SI,Indofood Agri Resources Ltd.,Consumer Defensive,SES
 SG,AAJ.SI,Sunmoon Food Company Limited,Consumer Defensive,SES
 SG,BAC.SI,Camsing Healthcare Limited,Consumer Defensive,SES
 SG,BEW.SI,JB Foods Limited,Consumer Defensive,SES
+SG,BHD.SI,China Mining International Limited,Consumer Defensive,SES
 SG,BNE.SI,Kencana Agri Limited,Consumer Defensive,SES
 SG,BQD.SI,Envictus International Holdings Limited,Consumer Defensive,SES
 SG,D01.SI,DFI Retail Group Holdings Limited,Consumer Defensive,SES
 SG,D03.SI,Del Monte Pacific Limited,Consumer Defensive,SES
 SG,E5H.SI,Golden Agri-Resources Ltd,Consumer Defensive,SES
 SG,EB5.SI,First Resources Limited,Consumer Defensive,SES
+SG,EMI.SI,Emperador Inc.,Consumer Defensive,SES
 SG,F03.SI,Food Empire Holdings Limited,Consumer Defensive,SES
 SG,F34.SI,Wilmar International Limited,Consumer Defensive,SES
 SG,F99.SI,"Fraser and Neave, Limited",Consumer Defensive,SES
@@ -2138,6 +2143,7 @@ SG,569.SI,Vicplas International Ltd,Healthcare,SES
 SG,584.SI,AJJ Medtech Holdings Limited,Healthcare,SES
 SG,5DX.SI,Meta Health Limited,Healthcare,SES
 SG,5WA.SI,OUE Healthcare Limited,Healthcare,SES
+SG,8A8.SI,China Medical System Holdings Limited,Healthcare,SES
 SG,8K7.SI,UG Healthcare Corporation Limited,Healthcare,SES
 SG,8YY.SI,Embracing Future Holdings Limited,Healthcare,SES
 SG,9G2.SI,Singapore Institute of Advanced Medicine Holdings Ltd.,Healthcare,SES
@@ -2173,6 +2179,7 @@ SG,42Z.SI,Eindec Corporation Limited,Industrials,SES
 SG,43B.SI,Secura Group Limited,Industrials,SES
 SG,43E.SI,VCPlus Limited,Industrials,SES
 SG,43F.SI,AcroMeta Group Limited,Industrials,SES
+SG,43Q.SI,Advancer Global Limited,Industrials,SES
 SG,500.SI,Tai Sin Electric Limited,Industrials,SES
 SG,53W.SI,Attika Group Ltd.,Industrials,SES
 SG,554.SI,King Wan Corporation Limited,Industrials,SES
@@ -2204,6 +2211,7 @@ SG,ALK.SI,All-Link Air & Sea Limited,Industrials,SES
 SG,AWC.SI,Brook Crompton Holdings Ltd.,Industrials,SES
 SG,BBP.SI,Hor Kew Corporation Limited,Industrials,SES
 SG,BDX.SI,GSH Corporation Limited,Industrials,SES
+SG,BFI.SI,Tiong Seng Holdings Limited,Industrials,SES
 SG,BFT.SI,Lincotrade & Associates Holdings Limited,Industrials,SES
 SG,BFU.SI,Tye Soon Limited,Industrials,SES
 SG,BIP.SI,Vibrant Group Limited,Industrials,SES
@@ -2271,6 +2279,7 @@ SG,S59.SI,SIA Engineering Company Limited,Industrials,SES
 SG,S61.SI,SBS Transit Ltd,Industrials,SES
 SG,S63.SI,Singapore Technologies Engineering Ltd,Industrials,SES
 SG,SES.SI,Shanaya Limited,Industrials,SES
+SG,SGR.SI,Sheffield Green Ltd.,Industrials,SES
 SG,TDED.SI,Delta Electronics (Thailand) Public Company Limited,Industrials,SES
 SG,UXSD.SI,Space Exploration Technologies Corp.,Industrials,SES
 SG,V7R.SI,Resources Global Development Limited,Industrials,SES
