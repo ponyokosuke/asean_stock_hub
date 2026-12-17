@@ -1645,6 +1645,7 @@ MY,7315.KL,AHB Holdings Berhad,Industrials,KLS
 MY,7323.KL,Ken Holdings Berhad,Industrials,KLS
 MY,7374.KL,Tien Wah Press Holdings Berhad,Industrials,KLS
 MY,7471.KL,Eden Inc. Berhad,Industrials,KLS
+MY,7544.KL,Quality Concrete Holdings Berhad,Industrials,KLS
 MY,7579.KL,AWC Berhad,Industrials,KLS
 MY,7595.KL,MGB Berhad,Industrials,KLS
 MY,7609.KL,Ajiya Berhad,Industrials,KLS
@@ -1694,7 +1695,6 @@ MY,1694.KL,Menang Corporation (M) Berhad,Real Estate,KLS
 MY,1724.KL,Paramount Corporation Berhad,Real Estate,KLS
 MY,2224.KL,Selangor Dredging Berhad,Real Estate,KLS
 MY,2259.KL,Talam Transform Berhad,Real Estate,KLS
-MY,2305.KL,AYER Holdings Berhad,Real Estate,KLS
 MY,2429.KL,Tanco Holdings Berhad,Real Estate,KLS
 MY,2682.KL,Parkwood Holdings Berhad,Real Estate,KLS
 MY,3158.KL,YNH Property Bhd,Real Estate,KLS
@@ -2187,13 +2187,13 @@ SG,1J4.SI,JEP Holdings Ltd.,Industrials,SES
 SG,1L2.SI,Hiap Seng Industries Limited,Industrials,SES
 SG,1MZ.SI,Nam Cheong Limited,Industrials,SES
 SG,1V3.SI,Mooreast Holdings Ltd.,Industrials,SES
+SG,40N.SI,Versalink Holdings Limited,Industrials,SES
 SG,41B.SI,Huationg Global Limited,Industrials,SES
 SG,42N.SI,IPS Securex Holdings Limited,Industrials,SES
 SG,42Z.SI,Eindec Corporation Limited,Industrials,SES
 SG,43B.SI,Secura Group Limited,Industrials,SES
 SG,43E.SI,VCPlus Limited,Industrials,SES
 SG,43F.SI,AcroMeta Group Limited,Industrials,SES
-SG,43Q.SI,Advancer Global Limited,Industrials,SES
 SG,500.SI,Tai Sin Electric Limited,Industrials,SES
 SG,508.SI,Fuji Offset Plates Manufacturing Ltd,Industrials,SES
 SG,53W.SI,Attika Group Ltd.,Industrials,SES
@@ -2304,7 +2304,6 @@ SG,ZKX.SI,Ever Glory United Holdings Limited,Industrials,SES
 SG,ZQM.SI,Soilbuild Construction Group Ltd.,Industrials,SES
 SG,1D5.SI,Capital World Limited,Real Estate,SES
 SG,1F3.SI,Aspen (Group) Holdings Limited,Real Estate,SES
-SG,1U8.SI,Rich Capital Holdings Limited,Real Estate,SES
 SG,40B.SI,HealthBank Holdings Limited,Real Estate,SES
 SG,41O.SI,LHN Limited,Real Estate,SES
 SG,581.SI,Sunrise Shares Holdings Ltd.,Real Estate,SES
@@ -3486,7 +3485,7 @@ TH,AVGO23.BK,Broadcom Inc.,Unknown,SET
 TH,AVGO80.BK,Broadcom Inc.,Unknown,SET
 TH,AXP06.BK,American Express Company,Unknown,SET
 TH,BABA06.BK,Alibaba Group Holding Limited,Unknown,SET
-TH,BABA11.BK,Alibaba Group Holding Limited,Unknown,SET
+TH,BABA11.BK,BABA11_DR BABA#KS,Unknown,SET
 TH,BABA13.BK,Alibaba Group Holding Limited,Unknown,SET
 TH,BAC03.BK,Bank of America Corporation,Unknown,SET
 TH,BDX06.BK,"Becton, Dickinson and Company",Unknown,SET
@@ -3733,7 +3732,7 @@ TH,NEE80.BK,"NextEra Energy, Inc.",Unknown,SET
 TH,NEM06.BK,Newmont Corporation,Unknown,SET
 TH,NEM23.BK,Newmont Corporation,Unknown,SET
 TH,NET03.BK,"Cloudflare, Inc.",Unknown,SET
-TH,NETEASE11.BK,"NetEase, Inc.",Unknown,SET
+TH,NETEASE11.BK,NETEASE11_DR NETEASE#KS,Unknown,SET
 TH,NETEASE80.BK,"NetEase, Inc.",Unknown,SET
 TH,NFLX06.BK,"Netflix, Inc.",Unknown,SET
 TH,NIKE80.BK,"NIKE, Inc.",Unknown,SET
@@ -3766,7 +3765,7 @@ TH,OXY03.BK,Occidental Petroleum Corporation,Unknown,SET
 TH,PANW19.BK,"Palo Alto Networks, Inc.",Unknown,SET
 TH,PANW80.BK,"Palo Alto Networks, Inc.",Unknown,SET
 TH,PFIZER19.BK,Pfizer Inc.,Unknown,SET
-TH,PINGAN11.BK,"Ping An Insurance (Group) Company of China, Ltd.",Unknown,SET
+TH,PINGAN11.BK,PINGAN11_DR PINGAN#KS,Unknown,SET
 TH,PINGAN80.BK,"Ping An Insurance (Group) Company of China, Ltd.",Unknown,SET
 TH,PLAB03.BK,Planet Labs PBC,Unknown,SET
 TH,PLTR03.BK,Palantir Technologies Inc.,Unknown,SET
@@ -3775,7 +3774,7 @@ TH,PLTR23.BK,Palantir Technologies Inc.,Unknown,SET
 TH,PLTR80.BK,Palantir Technologies Inc.,Unknown,SET
 TH,PNG80.BK,The Procter & Gamble Company,Unknown,SET
 TH,POPF.BK,Prime Office Leasehold Property Fund,Unknown,SET
-TH,POPMART11.BK,Pop Mart International Group Limited,Unknown,SET
+TH,POPMART11.BK,POPMART11_DR POPMART#KS,Unknown,SET
 TH,POPMART23.BK,Pop Mart International Group Limited,Unknown,SET
 TH,POPMART80.BK,Pop Mart International Group Limited,Unknown,SET
 TH,PWR03.BK,"Quanta Services, Inc.",Unknown,SET
@@ -3912,7 +3911,7 @@ TH,WORLD03.BK,WORLD03_DR WORLD#PI,Unknown,SET
 TH,WORLDA01.BK,WORLDA01_DR WORLDA#BLS,Unknown,SET
 TH,WUXI06.BK,WuXi Biologics (Cayman) Inc.,Unknown,SET
 TH,WUXI11.BK,WuXi Biologics (Cayman) Inc.,Unknown,SET
-TH,XIAOMI11.BK,Xiaomi Corporation,Unknown,SET
+TH,XIAOMI11.BK,XIAOMI11_DR XIAOMI#KS,Unknown,SET
 TH,XIAOMI13.BK,Xiaomi Corporation,Unknown,SET
 TH,XIAOMI19.BK,Xiaomi Corporation,Unknown,SET
 TH,XIAOMI23.BK,Xiaomi Corporation,Unknown,SET
