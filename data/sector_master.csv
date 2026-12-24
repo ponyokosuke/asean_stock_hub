@@ -711,6 +711,7 @@ ID,WEGE.JK,PT Wijaya Karya Bangunan Gedung Tbk,Industrials,JKT
 ID,WEHA.JK,PT WEHA Transportasi Indonesia Tbk,Industrials,JKT
 ID,WINS.JK,PT Wintermar Offshore Marine Tbk,Industrials,JKT
 ID,WMPP.JK,PT Widodo Makmur Perkasa Tbk,Industrials,JKT
+ID,WSKT.JK,PT Waskita Karya (Persero) Tbk,Industrials,JKT
 ID,AMAN.JK,PT Makmur Berkah Amanda Tbk,Real Estate,JKT
 ID,APLN.JK,PT Agung Podomoro Land Tbk,Real Estate,JKT
 ID,ASRI.JK,PT Alam Sutera Realty Tbk,Real Estate,JKT
@@ -899,6 +900,7 @@ MY,5151.KL,Hextar Global Berhad,Basic Materials,KLS
 MY,5165.KL,DFCITY Group Berhad,Basic Materials,KLS
 MY,5168.KL,Hartalega Holdings Berhad,Basic Materials,KLS
 MY,5183.KL,PETRONAS Chemicals Group Berhad,Basic Materials,KLS
+MY,5192.KL,EC Excel Holdings Berhad,Basic Materials,KLS
 MY,5197.KL,Focus Lumber Berhad,Basic Materials,KLS
 MY,5232.KL,Leon Fuat Berhad,Basic Materials,KLS
 MY,5273.KL,Chin Hin Group Berhad,Basic Materials,KLS
@@ -934,6 +936,7 @@ MY,7180.KL,Sern Kou Resources Berhad,Basic Materials,KLS
 MY,7188.KL,BTM Resources Berhad,Basic Materials,KLS
 MY,7192.KL,GIIB Holdings Berhad,Basic Materials,KLS
 MY,7202.KL,Hextar Retail Berhad,Basic Materials,KLS
+MY,7203.KL,Wang-Zheng Berhad,Basic Materials,KLS
 MY,7219.KL,AIZO Group Berhad,Basic Materials,KLS
 MY,7222.KL,Imaspro Corporation Berhad,Basic Materials,KLS
 MY,7223.KL,Jadi Imaging Holdings Berhad,Basic Materials,KLS
@@ -1097,7 +1100,6 @@ MY,7154.KL,Nexg Bina Berhad,Consumer Cyclical,KLS
 MY,7157.KL,CYL Corporation Berhad,Consumer Cyclical,KLS
 MY,7168.KL,PRG Holdings Berhad,Consumer Cyclical,KLS
 MY,7179.KL,Lagenda Properties Berhad,Consumer Cyclical,KLS
-MY,7186.KL,SWS Capital Berhad,Consumer Cyclical,KLS
 MY,7187.KL,Chin Hin Group Property Berhad,Consumer Cyclical,KLS
 MY,7200.KL,Tek Seng Holdings Berhad,Consumer Cyclical,KLS
 MY,7208.KL,Euro Holdings Berhad,Consumer Cyclical,KLS
@@ -1111,7 +1113,6 @@ MY,7243.KL,Magma Group Berhad,Consumer Cyclical,KLS
 MY,7246.KL,Signature International Berhad,Consumer Cyclical,KLS
 MY,7248.KL,SLP Resources Berhad,Consumer Cyclical,KLS
 MY,7285.KL,Tomypak Holdings Berhad,Consumer Cyclical,KLS
-MY,7412.KL,SHH Resources Holdings Berhad,Consumer Cyclical,KLS
 MY,7773.KL,EP Manufacturing Bhd,Consumer Cyclical,KLS
 MY,7811.KL,Sapura Industrial Berhad,Consumer Cyclical,KLS
 MY,7935.KL,Milux Corporation Berhad,Consumer Cyclical,KLS
@@ -1119,7 +1120,6 @@ MY,8079.KL,Lee Swee Kiat Group Berhad,Consumer Cyclical,KLS
 MY,8273.KL,Public Packages Holdings Berhad,Consumer Cyclical,KLS
 MY,8362.KL,KYM Holdings Bhd,Consumer Cyclical,KLS
 MY,8605.KL,Federal International Holdings Berhad,Consumer Cyclical,KLS
-MY,8672.KL,Kamdar Group (M) Berhad,Consumer Cyclical,KLS
 MY,8885.KL,Avillion Berhad,Consumer Cyclical,KLS
 MY,8966.KL,Techbase Industries Berhad,Consumer Cyclical,KLS
 MY,9091.KL,Emico Holdings Berhad,Consumer Cyclical,KLS
@@ -1137,7 +1137,6 @@ MY,0107.KL,Eduspec Holdings Berhad,Consumer Defensive,KLS
 MY,0117.KL,SMRT Holdings Berhad,Consumer Defensive,KLS
 MY,0136.KL,Greenyield Berhad,Consumer Defensive,KLS
 MY,0148.KL,Sunzen Group Berhad,Consumer Defensive,KLS
-MY,0158.KL,SCC Holdings Berhad,Consumer Defensive,KLS
 MY,0175.KL,HHRG Berhad,Consumer Defensive,KLS
 MY,0178.KL,Sedania Innovator Berhad,Consumer Defensive,KLS
 MY,0179.KL,Bioalpha Holdings Berhad,Consumer Defensive,KLS
@@ -1256,7 +1255,6 @@ MY,7252.KL,Teo Seng Capital Berhad,Consumer Defensive,KLS
 MY,7439.KL,Teck Guan Perdana Berhad,Consumer Defensive,KLS
 MY,7501.KL,Harn Len Corporation Bhd,Consumer Defensive,KLS
 MY,8303.KL,Lotus KFM Berhad,Consumer Defensive,KLS
-MY,8478.KL,Hwa Tai Industries Berhad,Consumer Defensive,KLS
 MY,8982.KL,Cepatwawasan Group Berhad,Consumer Defensive,KLS
 MY,9059.KL,TSH Resources Berhad,Consumer Defensive,KLS
 MY,9385.KL,Lay Hong Berhad,Consumer Defensive,KLS
@@ -1319,7 +1317,7 @@ MY,1818.KL,Bursa Malaysia Berhad,Financial Services,KLS
 MY,2488.KL,Alliance Bank Malaysia Berhad,Financial Services,KLS
 MY,3379.KL,Insas Berhad,Financial Services,KLS
 MY,5088.KL,Apex Equity Holdings Berhad,Financial Services,KLS
-MY,5108.KL,icapital.biz Berhad Unit,Financial Services,KLS
+MY,5108.KL,iCapital.biz Berhad,Financial Services,KLS
 MY,5139.KL,AEON Credit Service (M) Berhad,Financial Services,KLS
 MY,5185.KL,AFFIN Bank Berhad,Financial Services,KLS
 MY,5228.KL,ELK-Desa Resources Berhad,Financial Services,KLS
@@ -1597,8 +1595,6 @@ MY,6998.KL,Bintai Kinden Corporation Berhad,Industrials,KLS
 MY,7010.KL,PTT Synergy Group Berhad,Industrials,KLS
 MY,7013.KL,Hubline Berhad,Industrials,KLS
 MY,7016.KL,Chuan Huat Resources Berhad,Industrials,KLS
-MY,7017.KL,Komarkcorp Berhad,Industrials,KLS
-MY,7018.KL,CME Group Berhad,Industrials,KLS
 MY,7028.KL,Zecon Berhad,Industrials,KLS
 MY,7033.KL,Kumpulan H & L High-Tech Berhad,Industrials,KLS
 MY,7036.KL,Borneo Oil Berhad,Industrials,KLS
@@ -1612,7 +1608,6 @@ MY,7078.KL,Ahmad Zaki Resources Berhad,Industrials,KLS
 MY,7086.KL,AbleGroup Berhad,Industrials,KLS
 MY,7091.KL,Unimech Group Berhad,Industrials,KLS
 MY,7097.KL,Ta Win Holdings Berhad,Industrials,KLS
-MY,7099.KL,Mayu Global Group Berhad,Industrials,KLS
 MY,7115.KL,SKB Shutters Corporation Berhad,Industrials,KLS
 MY,7117.KL,CJ Century Logistics Holdings Berhad,Industrials,KLS
 MY,7129.KL,Asia File Corporation Bhd.,Industrials,KLS
@@ -1633,6 +1628,7 @@ MY,7201.KL,Progressive Impact Corporation Berhad,Industrials,KLS
 MY,7207.KL,Success Transformer Corporation Berhad,Industrials,KLS
 MY,7210.KL,FM Global Logistics Holdings Berhad,Industrials,KLS
 MY,7212.KL,Destini Berhad,Industrials,KLS
+MY,7218.KL,Arka Berhad,Industrials,KLS
 MY,7221.KL,BSL Corporation Berhad,Industrials,KLS
 MY,7225.KL,P.A. Resources Berhad,Industrials,KLS
 MY,7227.KL,UMS-Neiken Group Berhad,Industrials,KLS
@@ -1789,10 +1785,7 @@ MY,8664PC.KL,S P Setia Berhad,Real Estate,KLS
 MY,8745.KL,S & F Capital Berhad,Real Estate,KLS
 MY,8893.KL,M K Land Holdings Berhad,Real Estate,KLS
 MY,8923.KL,Jiankun International Berhad,Real Estate,KLS
-MY,9962.KL,Gromutual Berhad,Real Estate,KLS
-MY,0006.KL,Pineapple Resources Berhad,Technology,KLS
 MY,0008.KL,Willownex Berhad,Technology,KLS
-MY,0020.KL,NetX Holdings Berhad,Technology,KLS
 MY,0023.KL,IFCA MSC Berhad,Technology,KLS
 MY,0026.KL,Nova MSC Berhad,Technology,KLS
 MY,0028.KL,Scope Industries Berhad,Technology,KLS
@@ -1916,6 +1909,7 @@ MY,5357.KL,SkyeChip Berhad,Technology,KLS
 MY,6637.KL,PNE PCB Berhad,Technology,KLS
 MY,6963.KL,V.S. Industry Berhad,Technology,KLS
 MY,7022.KL,Globetronics Technology Bhd.,Technology,KLS
+MY,7031.KL,Amtel Holdings Berhad,Technology,KLS
 MY,7095.KL,P.I.E. Industrial Berhad,Technology,KLS
 MY,7100.KL,Uchi Technologies Berhad,Technology,KLS
 MY,7146.KL,AE Multi Holdings Berhad,Technology,KLS
@@ -1930,6 +1924,7 @@ MY,9172.KL,Formosa Prosonic Industries Berhad,Technology,KLS
 MY,9334.KL,KESM Industries Berhad,Technology,KLS
 MY,9377.KL,FSBM Holdings Berhad,Technology,KLS
 MY,9393.KL,Industronics Berhad,Technology,KLS
+MY,0163R1.KL,,Unknown,KLS
 MY,03009.KL,Seers Bhd,Unknown,KLS
 MY,03058.KL,Total Dynamic Holdings Berhad,Unknown,KLS
 MY,0840EB.KL,BTCETF-USD,Unknown,KLS
@@ -1961,6 +1956,7 @@ SG,A7RU.SI,Keppel Infrastructure Trust,Basic Materials,SES
 SG,AWG.SI,Ascent Bridge Limited,Basic Materials,SES
 SG,BAZ.SI,Lion Asiapac Limited,Basic Materials,SES
 SG,BEC.SI,BRC Asia Limited,Basic Materials,SES
+SG,BKK.SI,Luxking Group Holdings Limited,Basic Materials,SES
 SG,BTX.SI,Anchun International Holdings Ltd.,Basic Materials,SES
 SG,C05.SI,Chemical Industries (Far East) Limited,Basic Materials,SES
 SG,C8R.SI,Jiutian Chemical Group Limited,Basic Materials,SES
@@ -1970,6 +1966,7 @@ SG,N02.SI,NSL Ltd,Basic Materials,SES
 SG,N32.SI,Nippecraft Limited,Basic Materials,SES
 SG,NC2.SI,Sri Trang Agro-Industry Public Company Limited,Basic Materials,SES
 SG,NPW.SI,Malaysia Smelting Corporation Berhad,Basic Materials,SES
+SG,OAJ.SI,Fortress Minerals Limited,Basic Materials,SES
 SG,P52.SI,Pan-United Corporation Ltd,Basic Materials,SES
 SG,QES.SI,China Sunsine Chemical Holdings Ltd.,Basic Materials,SES
 SG,QNS.SI,Southern Alliance Mining Ltd.,Basic Materials,SES
@@ -1979,6 +1976,7 @@ SG,TSCD.SI,The Siam Cement Public Company Limited,Basic Materials,SES
 SG,Y8E.SI,Samurai 2K Aerosol Limited,Basic Materials,SES
 SG,ZBA.SI,Infinity Development Holdings Company Limited,Basic Materials,SES
 SG,1D1.SI,UnUsUaL Limited,Communication Services,SES
+SG,9VW.SI,Polaris E&M Limited,Communication Services,SES
 SG,AWV.SI,Captii Limited,Communication Services,SES
 SG,BAI.SI,Digilife Technologies Limited,Communication Services,SES
 SG,CC3.SI,StarHub Ltd,Communication Services,SES
@@ -1986,6 +1984,7 @@ SG,CJLU.SI,NetLink NBN Trust,Communication Services,SES
 SG,E27.SI,The Place Holdings Limited,Communication Services,SES
 SG,GEH.SI,Goodwill Entertainment Holding Limited,Communication Services,SES
 SG,HTCD.SI,Tencent Holdings Limited,Communication Services,SES
+SG,OMK.SI,Vividthree Holdings Ltd.,Communication Services,SES
 SG,S7OU.SI,Asian Pay Television Trust,Communication Services,SES
 SG,SEJ.SI,NoonTalk Media Limited,Communication Services,SES
 SG,T41.SI,TeleChoice International Limited,Communication Services,SES
@@ -2012,7 +2011,6 @@ SG,5JK.SI,Hiap Hoe Limited,Consumer Cyclical,SES
 SG,5KI.SI,Soup Holdings Limited,Consumer Cyclical,SES
 SG,5LE.SI,Sitra Holdings (International) Limited,Consumer Cyclical,SES
 SG,5ML.SI,Old Chang Kee Ltd.,Consumer Cyclical,SES
-SG,5OI.SI,Japan Foods Holding Ltd.,Consumer Cyclical,SES
 SG,5OX.SI,Mary Chia Holdings Limited,Consumer Cyclical,SES
 SG,5RA.SI,Asia-Pacific Strategic Investments Limited,Consumer Cyclical,SES
 SG,5SO.SI,Duty Free International Limited,Consumer Cyclical,SES
@@ -2036,7 +2034,6 @@ SG,C41.SI,Cortina Holdings Limited,Consumer Cyclical,SES
 SG,DM0.SI,PSC Corporation Ltd.,Consumer Cyclical,SES
 SG,F10.SI,F J Benjamin Holdings Ltd,Consumer Cyclical,SES
 SG,G13.SI,Genting Singapore Limited,Consumer Cyclical,SES
-SG,G50.SI,Grand Banks Yachts Limited,Consumer Cyclical,SES
 SG,H07.SI,Stamford Land Corporation Ltd,Consumer Cyclical,SES
 SG,H12.SI,Hotel Royal Limited,Consumer Cyclical,SES
 SG,H15.SI,Hotel Properties Limited,Consumer Cyclical,SES
@@ -2050,10 +2047,8 @@ SG,KUH.SI,TSH Corporation Limited,Consumer Cyclical,SES
 SG,M01.SI,Metro Holdings Limited,Consumer Cyclical,SES
 SG,N08.SI,New Toyo International Holdings Ltd,Consumer Cyclical,SES
 SG,NIO.SI,NIO Inc.,Consumer Cyclical,SES
-SG,O08.SI,Ossia International Limited,Consumer Cyclical,SES
 SG,O9E.SI,Parkson Retail Asia Limited,Consumer Cyclical,SES
 SG,OU8.SI,Centurion Corporation Limited,Consumer Cyclical,SES
-SG,PPC.SI,ProsperCap Corporation Limited,Consumer Cyclical,SES
 SG,RVS.SI,HomesToLife Ltd.,Consumer Cyclical,SES
 SG,S07.SI,Shangri-La Asia Limited,Consumer Cyclical,SES
 SG,S29.SI,Stamford Tyres Corporation Limited,Consumer Cyclical,SES
@@ -2100,7 +2095,6 @@ SG,P8Z.SI,Bumitama Agri Ltd.,Consumer Defensive,SES
 SG,Q01.SI,QAF Limited,Consumer Defensive,SES
 SG,RQ1.SI,Overseas Education Limited,Consumer Defensive,SES
 SG,TCPD.SI,CP ALL Public Company Limited,Consumer Defensive,SES
-SG,V3M.SI,Metech International Limited,Consumer Defensive,SES
 SG,VC2.SI,Olam Group Limited,Consumer Defensive,SES
 SG,Y03.SI,Yeo Hiap Seng Limited,Consumer Defensive,SES
 SG,Y92.SI,Thai Beverage Public Company Limited,Consumer Defensive,SES
@@ -2110,6 +2104,7 @@ SG,5AU.SI,AP Oil International Limited,Energy,SES
 SG,5E2.SI,Seatrium Limited,Energy,SES
 SG,5G2.SI,Kim Heng Limited,Energy,SES
 SG,5NF.SI,Mencast Holdings Ltd.,Energy,SES
+SG,5OQ.SI,TEHO International Inc Ltd.,Energy,SES
 SG,5WH.SI,Rex International Holding Limited,Energy,SES
 SG,BDU.SI,Federal International (2000) Ltd,Energy,SES
 SG,BEZ.SI,Beng Kuang Marine Limited,Energy,SES
@@ -2126,6 +2121,7 @@ SG,T13.SI,RH PetroGas Limited,Energy,SES
 SG,TPED.SI,PTT Exploration and Production Public Company Limited,Energy,SES
 SG,Y35.SI,AnAn International Limited,Energy,SES
 SG,42T.SI,The Trendlines Group Ltd.,Financial Services,SES
+SG,5QY.SI,Net Pacific Holdings Limited,Financial Services,SES
 SG,5UA.SI,Luminor Financial Holdings Limited,Financial Services,SES
 SG,8A1.SI,Heptamax International Limited,Financial Services,SES
 SG,8YZ.SI,Yangzijiang Maritime Development Ltd.,Financial Services,SES
@@ -2151,7 +2147,6 @@ SG,U10.SI,UOB-Kay Hian Holdings Limited,Financial Services,SES
 SG,U11.SI,United Overseas Bank Limited,Financial Services,SES
 SG,U13.SI,United Overseas Insurance Limited,Financial Services,SES
 SG,YF8.SI,Yangzijiang Financial Holding Ltd.,Financial Services,SES
-SG,1B1.SI,HC Surgical Specialists Limited,Healthcare,SES
 SG,1D4.SI,Aoxin Q & M Dental Group Limited,Healthcare,SES
 SG,1H3.SI,Duvalco Holdings Limited,Healthcare,SES
 SG,1J5.SI,Hyphens Pharma International Limited,Healthcare,SES
@@ -2181,7 +2176,7 @@ SG,T14.SI,Tianjin Pharmaceutical Da Ren Tang Group Corporation Limited,Healthcar
 SG,ULG.SI,UltraGreen.ai Limited,Healthcare,SES
 SG,V8Y.SI,Quantum Healthcare Limited,Healthcare,SES
 SG,Z4D.SI,Medi Lifestyle Limited,Healthcare,SES
-SG,1AZ.SI,Audience Analytics Limited,Industrials,SES
+SG,1A1.SI,Wong Fong Industries Limited,Industrials,SES
 SG,1E3.SI,Sanli Environmental Limited,Industrials,SES
 SG,1J4.SI,JEP Holdings Ltd.,Industrials,SES
 SG,1L2.SI,Hiap Seng Industries Limited,Industrials,SES
@@ -2190,6 +2185,7 @@ SG,40N.SI,Versalink Holdings Limited,Industrials,SES
 SG,41B.SI,Huationg Global Limited,Industrials,SES
 SG,42N.SI,IPS Securex Holdings Limited,Industrials,SES
 SG,42Z.SI,Eindec Corporation Limited,Industrials,SES
+SG,43B.SI,Secura Group Limited,Industrials,SES
 SG,43E.SI,VCPlus Limited,Industrials,SES
 SG,43F.SI,AcroMeta Group Limited,Industrials,SES
 SG,500.SI,Tai Sin Electric Limited,Industrials,SES
@@ -2205,12 +2201,12 @@ SG,5EW.SI,Sevens Atelier Limited,Industrials,SES
 SG,5G9.SI,Tritech Group Limited,Industrials,SES
 SG,5GZ.SI,HGH Holdings Ltd.,Industrials,SES
 SG,5HV.SI,Koh Brothers Eco Engineering Limited,Industrials,SES
-SG,5IF.SI,Natural Cool Holdings Limited,Industrials,SES
 SG,5LY.SI,Marco Polo Marine Ltd.,Industrials,SES
 SG,5MZ.SI,Kingsmen Creatives Ltd.,Industrials,SES
 SG,5NV.SI,Chasen Holdings Limited,Industrials,SES
 SG,5OC.SI,Koyo International Limited,Industrials,SES
 SG,5TJ.SI,Far East Group Limited,Industrials,SES
+SG,5TT.SI,Keong Hong Holdings Limited,Industrials,SES
 SG,5UL.SI,Atlantic Navigation Holdings (Singapore) Limited,Industrials,SES
 SG,5VP.SI,GDS Global Limited,Industrials,SES
 SG,5WF.SI,ISOTeam Ltd.,Industrials,SES
@@ -2220,15 +2216,18 @@ SG,A04.SI,ASL Marine Holdings Ltd.,Industrials,SES
 SG,A33.SI,Southern Archipelago Ltd.,Industrials,SES
 SG,ALK.SI,All-Link Air & Sea Limited,Industrials,SES
 SG,AWC.SI,Brook Crompton Holdings Ltd.,Industrials,SES
-SG,AWM.SI,Shanghai Turbo Enterprises Ltd,Industrials,SES
 SG,BBP.SI,Hor Kew Corporation Limited,Industrials,SES
+SG,BCV.SI,Qian Hu Corporation Limited,Industrials,SES
 SG,BDX.SI,GSH Corporation Limited,Industrials,SES
 SG,BFT.SI,Lincotrade & Associates Holdings Limited,Industrials,SES
 SG,BFU.SI,Tye Soon Limited,Industrials,SES
 SG,BIP.SI,Vibrant Group Limited,Industrials,SES
+SG,BJD.SI,VibroPower Corporation Limited,Industrials,SES
 SG,BLR.SI,Darco Water Technologies Limited,Industrials,SES
 SG,BN4.SI,Keppel Ltd.,Industrials,SES
 SG,BQM.SI,Tiong Woon Corporation Holding Ltd,Industrials,SES
+SG,BQN.SI,BH Global Corporation Limited,Industrials,SES
+SG,BRD.SI,Sapphire Corporation Limited,Industrials,SES
 SG,BS6.SI,Yangzijiang Shipbuilding (Holdings) Ltd.,Industrials,SES
 SG,BTJ.SI,A-Sonic Aerospace Limited,Industrials,SES
 SG,BTM.SI,Penguin International Limited,Industrials,SES
@@ -2342,6 +2341,7 @@ SG,CY6U.SI,CapitaLand India Trust,Real Estate,SES
 SG,D5IU.SI,Landmark REIT,Real Estate,SES
 SG,DCRU.SI,Digital Core REIT,Real Estate,SES
 SG,DHLU.SI,Daiwa House Logistics Trust,Real Estate,SES
+SG,EH5.SI,United Overseas Australia Ltd,Real Estate,SES
 SG,F17.SI,GuocoLand Limited,Real Estate,SES
 SG,F86.SI,MYP Ltd.,Real Estate,SES
 SG,H13.SI,Ho Bee Land Limited,Real Estate,SES
@@ -2369,6 +2369,7 @@ SG,P36.SI,Pan Hong Holdings Group Limited,Real Estate,SES
 SG,P40U.SI,Starhill Global Real Estate Investment Trust,Real Estate,SES
 SG,Q5T.SI,Far East Hospitality Trust,Real Estate,SES
 SG,S3N.SI,Global Resource Construction Ltd.,Real Estate,SES
+SG,S9B.SI,Amcorp Global Limited,Real Estate,SES
 SG,SEB.SI,Stoneweg Europe Stapled Trust,Real Estate,SES
 SG,SET.SI,Stoneweg Europe Stapled Trust,Real Estate,SES
 SG,SHE.SI,Soon Hock Enterprise Holding Limited,Real Estate,SES
@@ -2386,6 +2387,7 @@ SG,W8W.SI,Coliwoo Holdings Limited,Real Estate,SES
 SG,XZL.SI,Acrophyte Hospitality Trust,Real Estate,SES
 SG,Z25.SI,Yanlord Land Group Limited,Real Estate,SES
 SG,1R6.SI,DX-Tech Holdings Limited,Technology,SES
+SG,1Y1.SI,9R Limited,Technology,SES
 SG,41F.SI,GSS Energy Limited,Technology,SES
 SG,42E.SI,Choo Chiang Holdings Ltd.,Technology,SES
 SG,42F.SI,TOTM Technologies Limited,Technology,SES
@@ -2432,6 +2434,7 @@ SG,RCU.SI,Assurance Healthcare Limited,Technology,SES
 SG,S69.SI,Serial System Ltd,Technology,SES
 SG,S71.SI,Sunright Limited,Technology,SES
 SG,TKU.SI,Toku Ltd.,Technology,SES
+SG,TVV.SI,OxPay Financial Limited,Technology,SES
 SG,U77.SI,Sarine Technologies Ltd.,Technology,SES
 SG,UGBD.SI,Grab Holdings Limited,Technology,SES
 SG,V03.SI,Venture Corporation Limited,Technology,SES
@@ -2454,6 +2457,7 @@ SG,HZJD.SI,"Zhongji Innolight Co., Ltd.",Unknown,SES
 SG,ITKD.SI,Perusahaan Perseroan (Persero) PT Telekomunikasi Indonesia Tbk,Unknown,SES
 SG,MENU.SI,Elite UK REIT,Unknown,SES
 SG,PWPR.SI,,Unknown,SES
+SG,Q96R.SI,,Unknown,SES
 SG,S45U.SI,Singapore Index Fund,Unknown,SES
 SG,TBDD.SI,Bangkok Dusit Medical Services Public Company Limited,Unknown,SES
 SG,UGGD.SI,Sea Limited,Unknown,SES
@@ -2526,6 +2530,7 @@ TH,SK.BK,Sirakorn Public Company Limited,Basic Materials,SET
 TH,SKN.BK,S.Kijchai Enterprise Public Company Limited,Basic Materials,SET
 TH,SMART.BK,MFC Smart Fixed Income,Basic Materials,SET
 TH,SMIT.BK,Sahamit Machinery Public Company Limited,Basic Materials,SET
+TH,SPG.BK,Siam Pan Group Public Company Limited,Basic Materials,SET
 TH,SSSC.BK,Siam Steel Service Center Public Company Limited,Basic Materials,SET
 TH,STA.BK,Sri Trang Agro-Industry Public Company Limited,Basic Materials,SET
 TH,STC.BK,STC Concrete Product Public Company Limited,Basic Materials,SET
@@ -2620,7 +2625,6 @@ TH,AH.BK,AAPICO Hitech Public Company Limited,Consumer Cyclical,SET
 TH,AJ.BK,A.J. Plast Public Company Limited,Consumer Cyclical,SET
 TH,AMZN01.BK,"Amazon.com, Inc.",Consumer Cyclical,SET
 TH,AMZN80.BK,"Amazon.com, Inc.",Consumer Cyclical,SET
-TH,ANTA13.BK,ANTA Sports Products Limited,Consumer Cyclical,SET
 TH,AQUA.BK,Aqua Corporation Public Company Limited,Consumer Cyclical,SET
 TH,ASIA.BK,Asia Hotel Public Company Limited,Consumer Cyclical,SET
 TH,AU.BK,After You Public Company Limited,Consumer Cyclical,SET
@@ -2698,7 +2702,6 @@ TH,NDR.BK,N.D. Rubber Public Company Limited,Consumer Cyclical,SET
 TH,NEP.BK,NEP Realty and Industry Public Company Limited,Consumer Cyclical,SET
 TH,NPK.BK,New Plus Knitting Public Company Limited,Consumer Cyclical,SET
 TH,OGC.BK,Ocean Glass Public Company Limited,Consumer Cyclical,SET
-TH,OHTL.BK,OHTL Public Company Limited,Consumer Cyclical,SET
 TH,ONSENS.BK,Onsen Retreat and Spa Group Public Company Limited,Consumer Cyclical,SET
 TH,PACO.BK,President Automobile Industries Public Company Limited,Consumer Cyclical,SET
 TH,PAF.BK,Pan Asia Footwear Public Company Limited,Consumer Cyclical,SET
@@ -2718,7 +2721,6 @@ TH,S.BK,Singha Estate Public Company Limited,Consumer Cyclical,SET
 TH,SABINA.BK,Sabina Public Company Limited,Consumer Cyclical,SET
 TH,SANKO.BK,Sanko Diecasting (Thailand) Public Company Limited,Consumer Cyclical,SET
 TH,SAT.BK,Somboon Advance Technology Public Company Limited,Consumer Cyclical,SET
-TH,SAWANG.BK,Sawang Export Public Company Limited,Consumer Cyclical,SET
 TH,SBUX80.BK,Starbucks Corporation,Consumer Cyclical,SET
 TH,SCGP.BK,SCG Packaging Public Company Limited,Consumer Cyclical,SET
 TH,SCL.BK,S.C.L Motor Part Public Company Limited,Consumer Cyclical,SET
@@ -2966,7 +2968,6 @@ TH,MST.BK,Maybank Securities (Thailand) Public Company Limited,Financial Service
 TH,MTC.BK,Muangthai Capital Public Company Limited,Financial Services,SET
 TH,MTI.BK,Muang Thai Insurance Public Company Limited,Financial Services,SET
 TH,NCAP.BK,Next Capital Public Company Limited,Financial Services,SET
-TH,NKI.BK,The Navakij Insurance Public Company Limited,Financial Services,SET
 TH,PINGAN01.BK,"Ping An Insurance (Group) Company of China, Ltd.",Financial Services,SET
 TH,S11.BK,S 11 Group Public Company Limited,Financial Services,SET
 TH,SAK.BK,Saksiam Leasing Public Company Limited,Financial Services,SET
@@ -2987,7 +2988,7 @@ TH,THANI.BK,Ratchthani Leasing Public Company Limited,Financial Services,SET
 TH,THREH.BK,Thaire Group Holdings Public Company Limited,Financial Services,SET
 TH,THREL.BK,Thaire Life Assurance Public Company Limited,Financial Services,SET
 TH,TIDLOR.BK,Tidlor Holdings Public Company Limited,Financial Services,SET
-TH,TIF1.BK,Thai Industrial Fund 1 Ord,Financial Services,SET
+TH,TIF1.BK,Thai Industrial Fund 1,Financial Services,SET
 TH,TIPH.BK,Dhipaya Group Holdings Public Company Limited,Financial Services,SET
 TH,TISCO.BK,TISCO Financial Group Public Company Limited,Financial Services,SET
 TH,TK.BK,Thitikorn Public Company Limited,Financial Services,SET
@@ -3271,7 +3272,6 @@ TH,FUTURERT.BK,Future City Leasehold Real Estate Investment Trust,Real Estate,SE
 TH,GAHREIT.BK,Grande Hospitality Real Estate Investment Trust,Real Estate,SET
 TH,GROREIT.BK,Grande Royal Orchid Hospitality Real Estate Investment Trust with Buy-Back Condition,Real Estate,SET
 TH,GVREIT.BK,Golden Ventures Leasehold Real Estate Investment Trust,Real Estate,SET
-TH,HYDROGEN.BK,Hydrogen Freehold and Leasehold Real Estate Investment Trust,Real Estate,SET
 TH,IMPACT.BK,IMPACT Growth Real Estate Investment Trust,Real Estate,SET
 TH,INETREIT.BK,INET Freehold and Leasehold Real Estate Investment Trust,Real Estate,SET
 TH,ISSARA.BK,Issara Real Estate Investment Trust,Real Estate,SET
@@ -3279,23 +3279,24 @@ TH,J.BK,JAS Asset Public Company Limited,Real Estate,SET
 TH,JAK.BK,Jakpaisan Estate Public Company Limited,Real Estate,SET
 TH,JCK.BK,JCK International Public Company Limited,Real Estate,SET
 TH,KC.BK,K.C. Property Public Company Limited,Real Estate,SET
+TH,KPNREIT.BK,KPN Freehold and Leasehold Real Estate Investment Trust,Real Estate,SET
 TH,KTBSTMR.BK,KTBST Mixed Freehold and Leasehold Real Estate Investment Trust,Real Estate,SET
 TH,KUN.BK,Villa Kunalai Public Company Limited,Real Estate,SET
 TH,KWC.BK,Krungdhep Sophon Public Company Limited,Real Estate,SET
 TH,LALIN.BK,Lalin Property Public Company Limited,Real Estate,SET
 TH,LH.BK,Land and Houses Public Company Limited,Real Estate,SET
-TH,LHHOTEL.BK,LH Hotel Leasehold Real Estate Inv Trust,Real Estate,SET
+TH,LHHOTEL.BK,LH Hotel Leasehold Real Estate Investment Trust,Real Estate,SET
 TH,LHRREIT.BK,Land And Houses Residential Freehold And Leasehold Real Estate Investment Trust,Real Estate,SET
 TH,LHSC.BK,LH Shopping Centers Leasehold Real Estate Investment Trust,Real Estate,SET
 TH,LPN.BK,L.P.N. Development Public Company Limited,Real Estate,SET
 TH,MDX.BK,MDX Public Company Limited,Real Estate,SET
 TH,MII.BK,MFC Industrial Investment Property and Leasehold Fund,Real Estate,SET
-TH,MIPF.BK,Millionaire Property Fund Ord,Real Estate,SET
+TH,MIPF.BK,Millionaire Property Fund,Real Estate,SET
 TH,MJD.BK,Major Development Public Company Limited,Real Estate,SET
 TH,MJLF.BK,Major Cineplex Lifestyle Leasehold Property Fund.,Real Estate,SET
 TH,MK.BK,M.K. Real Estate Development Public Company Limited,Real Estate,SET
 TH,MMM.BK,MFC Short Maturity Management,Real Estate,SET
-TH,MNIT.BK,MFC-Nichada Thani Prop Fun Ord,Real Estate,SET
+TH,MNIT.BK,MFC-Nichada Thani Property Fund 2,Real Estate,SET
 TH,NCH.BK,N.C. Housing Public Company Limited,Real Estate,SET
 TH,NOBLE.BK,Noble Development Public Company Limited,Real Estate,SET
 TH,NVD.BK,Nirvana Development Public Company Limited,Real Estate,SET
@@ -3313,8 +3314,8 @@ TH,PROUD.BK,Proud Real Estate Public Company Limited,Real Estate,SET
 TH,PSH.BK,Pruksa Holding Public Company Limited,Real Estate,SET
 TH,QH.BK,Quality Houses Public Company Limited,Real Estate,SET
 TH,QHBREIT.BK,Quality Houses Business Complex Leasehold Real Estate Investment Trust,Real Estate,SET
-TH,QHHRREIT.BK,Quality Houses Hotel and Resid REIT Ord,Real Estate,SET
-TH,QHOP.BK,Quality Hospitality Leasehold Ord,Real Estate,SET
+TH,QHHRREIT.BK,Quality Houses Hotel And Residence Freehold And Leasehold Reit,Real Estate,SET
+TH,QHOP.BK,Quality Hospitality Leasehold Property Fund,Real Estate,SET
 TH,RICHY.BK,Richy Place 2002 Public Company Limited,Real Estate,SET
 TH,RML.BK,Raimon Land Public Company Limited,Real Estate,SET
 TH,SA.BK,Siamese Asset Public Company Limited,Real Estate,SET
@@ -3437,7 +3438,7 @@ TH,TPS.BK,The Practical Solution Public Company Limited,Technology,SET
 TH,VCOM.BK,Vintcom Technology Public Company Limited,Technology,SET
 TH,XIAOMI01.BK,Xiaomi Corporation,Technology,SET
 TH,XIAOMI80.BK,Xiaomi Corporation,Technology,SET
-TH,3BBIF.BK,3BB INTERNET INFRASTRUCTURE FUND ORD,Unknown,SET
+TH,3BBIF.BK,3BB Internet Infrastructure Fund,Unknown,SET
 TH,AAOI03.BK,"Applied Optoelectronics, Inc.",Unknown,SET
 TH,AAOI23.BK,"Applied Optoelectronics, Inc.",Unknown,SET
 TH,AAPL03.BK,Apple Inc.,Unknown,SET
@@ -3507,8 +3508,8 @@ TH,BONDAS19.BK,BONDAS19_DR BONDAS#YUANTA,Unknown,SET
 TH,BONDUS01.BK,BONDUS01_DR BONDUS#BLS,Unknown,SET
 TH,BOTZ80.BK,BOTZ80_DR BOTZ#KTB,Unknown,SET
 TH,BRKB23.BK,Berkshire Hathaway Inc.,Unknown,SET
-TH,BRRGIF.BK,BURIRAM SUGAR GROUP POWER PLANT INFR FD,Unknown,SET
-TH,BTSGIF.BK,BTS Rail Mass Transit Growth Infra,Unknown,SET
+TH,BRRGIF.BK,Buriram Sugar Group Power Plant Infrastructure Fund,Unknown,SET
+TH,BTSGIF.BK,BTS Rail Mass Transit Growth Infrastructure Fund,Unknown,SET
 TH,BYDCOM80.BK,BYD Company Limited,Unknown,SET
 TH,CAMBRI80.BK,Cambricon Technologies Corporation Limited,Unknown,SET
 TH,CAT19.BK,Caterpillar Inc.,Unknown,SET
@@ -3547,7 +3548,7 @@ TH,COPX03.BK,COPX03_DR COPX#PI,Unknown,SET
 TH,COPX80.BK,COPX80_DR COPX#KTB,Unknown,SET
 TH,COSTCO19.BK,Costco Wholesale Corporation,Unknown,SET
 TH,COSTCO80.BK,Costco Wholesale Corporation,Unknown,SET
-TH,CPNCG.BK,CPN Commercial Growth Leasehol Ord,Unknown,SET
+TH,CPNCG.BK,CPN Commercial Growth Leasehold Property Fund,Unknown,SET
 TH,CRDO23.BK,Credo Technology Group Holding Ltd,Unknown,SET
 TH,CRDO80.BK,Credo Technology Group Holding Ltd,Unknown,SET
 TH,CRM06.BK,"Salesforce, Inc.",Unknown,SET
@@ -3566,12 +3567,12 @@ TH,DELL19.BK,Dell Technologies Inc.,Unknown,SET
 TH,DELL23.BK,Dell Technologies Inc.,Unknown,SET
 TH,DELL80.BK,Dell Technologies Inc.,Unknown,SET
 TH,DEYE80.BK,"Ningbo Deye Technology Group Co., Ltd.",Unknown,SET
-TH,DIF.BK,Digital Telecommunications Infrastructur,Unknown,SET
+TH,DIF.BK,Digital Telecommunications Infrastructure Fund,Unknown,SET
 TH,DISNEY19.BK,The Walt Disney Company,Unknown,SET
 TH,DOLLARG80.BK,Dollar General Corporation,Unknown,SET
 TH,DUOL06.BK,"Duolingo, Inc.",Unknown,SET
 TH,ECHO03.BK,EchoStar Corporation,Unknown,SET
-TH,EGATIF.BK,"NBPP BLOCK 1 INF FD, ELECT GEN AU OF THA",Unknown,SET
+TH,EGATIF.BK,Electricity Generating Authority Of Thailand- North Bangkok Power Plant Block 1 Infrastructure Fund,Unknown,SET
 TH,ELMT03.BK,The Elmet Group Co.,Unknown,SET
 TH,EOSE03.BK,"Eos Energy Enterprises, Inc.",Unknown,SET
 TH,EOSE23.BK,"Eos Energy Enterprises, Inc.",Unknown,SET
@@ -3586,6 +3587,7 @@ TH,FABRINET80.BK,Fabrinet,Unknown,SET
 TH,FANUC23.BK,Fanuc Corporation,Unknown,SET
 TH,FCX23.BK,Freeport-McMoRan Inc.,Unknown,SET
 TH,FERRARI80.BK,Ferrari N.V.,Unknown,SET
+TH,FINNO.BK,"Finnomena Co.,Ltd",Unknown,SET
 TH,FSLR03.BK,"First Solar, Inc.",Unknown,SET
 TH,FTNT03.BK,"Fortinet, Inc.",Unknown,SET
 TH,FWONK06.BK,Formula One Group,Unknown,SET
@@ -3624,7 +3626,7 @@ TH,HOOD80.BK,"Robinhood Markets, Inc.",Unknown,SET
 TH,HORIZON23.BK,Horizon Robotics,Unknown,SET
 TH,HPE03.BK,Hewlett Packard Enterprise Company,Unknown,SET
 TH,HPE80.BK,Hewlett Packard Enterprise Company,Unknown,SET
-TH,HPF.BK,HEMARAJ INDUSTRIAL PRP & LEASEHOLD FUND,Unknown,SET
+TH,HPF.BK,Hemaraj Industrial Property and Leasehold Fund,Unknown,SET
 TH,HPG19.BK,Hoa Phat Group Joint Stock Company,Unknown,SET
 TH,HSBC11.BK,HSBC Holdings plc,Unknown,SET
 TH,HUAHONG80.BK,Hua Hong Grace Semiconductor Limited,Unknown,SET
@@ -3659,7 +3661,7 @@ TH,JOBY03.BK,"Joby Aviation, Inc.",Unknown,SET
 TH,JPMUS06.BK,JPMorgan Chase & Co.,Unknown,SET
 TH,JPMUS19.BK,JPMorgan Chase & Co.,Unknown,SET
 TH,JTEK19.BK,JTEK19_DR JTEK#YUANTA,Unknown,SET
-TH,KBSPIF.BK,Khonburi Sugar Power Plant Infra,Unknown,SET
+TH,KBSPIF.BK,Khonburi Sugar Power Plant Infrastructure Fund,Unknown,SET
 TH,KEYENCE23.BK,Keyence Corporation,Unknown,SET
 TH,KINGSOFT23.BK,Kingsoft Corporation Limited,Unknown,SET
 TH,KIOXIA23.BK,Kioxia Holdings Corporation,Unknown,SET
@@ -3687,9 +3689,9 @@ TH,LRCX19.BK,Lam Research Corporation,Unknown,SET
 TH,LRCX23.BK,Lam Research Corporation,Unknown,SET
 TH,LRCX80.BK,Lam Research Corporation,Unknown,SET
 TH,LULU06.BK,lululemon athletica inc.,Unknown,SET
-TH,LUXF.BK,Luxury Real Estate Investment Ord,Unknown,SET
+TH,LUXF.BK,Luxury Real Estate Investment Fund,Unknown,SET
 TH,LUXSHARE80.BK,"Luxshare Precision Industry Co., Ltd.",Unknown,SET
-TH,M-STOR.BK,MFC-Strategic Storage Fund Ord,Unknown,SET
+TH,M-STOR.BK,MFC-Strategic Storage Fund,Unknown,SET
 TH,MA80.BK,Mastercard Incorporated,Unknown,SET
 TH,MEITUAN19.BK,Meituan,Unknown,SET
 TH,MEITUAN23.BK,Meituan,Unknown,SET
@@ -3703,8 +3705,8 @@ TH,MICRON23.BK,"Micron Technology, Inc.",Unknown,SET
 TH,MICRON80.BK,"Micron Technology, Inc.",Unknown,SET
 TH,MITSU19.BK,"Mitsubishi Heavy Industries, Ltd.",Unknown,SET
 TH,MKSI03.BK,MKS Inc.,Unknown,SET
-TH,MNIT2.BK,MFC-Nichada Thani Prop Fund 2 Ord,Unknown,SET
-TH,MNRF.BK,Multi-National Residence Fund Ord,Unknown,SET
+TH,MNIT2.BK,MFC-Nichada Thani Property Fund 2,Unknown,SET
+TH,MNRF.BK,MFC Multi-National Residence Fund,Unknown,SET
 TH,MNSO80.BK,MINISO Group Holding Limited,Unknown,SET
 TH,MNST06.BK,Monster Beverage Corporation,Unknown,SET
 TH,MP23.BK,MP Materials Corp.,Unknown,SET
@@ -3779,7 +3781,7 @@ TH,PLTR06.BK,Palantir Technologies Inc.,Unknown,SET
 TH,PLTR23.BK,Palantir Technologies Inc.,Unknown,SET
 TH,PLTR80.BK,Palantir Technologies Inc.,Unknown,SET
 TH,PNG80.BK,The Procter & Gamble Company,Unknown,SET
-TH,POPF.BK,Prime Office Leasehold Prpty C Share,Unknown,SET
+TH,POPF.BK,Prime Office Leasehold Property Fund,Unknown,SET
 TH,POPMART11.BK,POPMART11_DR POPMART#KS,Unknown,SET
 TH,POPMART23.BK,Pop Mart International Group Limited,Unknown,SET
 TH,POPMART80.BK,Pop Mart International Group Limited,Unknown,SET
@@ -3845,12 +3847,12 @@ TH,SPFIN80.BK,SPFIN80_DR SPFIN#KTB,Unknown,SET
 TH,SPHLTH80.BK,SPHLTH80_DR SPHLTH#KTB,Unknown,SET
 TH,SPOT06.BK,Spotify Technology S.A.,Unknown,SET
 TH,SPTECH80.BK,SPTECH80_DR SPTECH#KTB,Unknown,SET
-TH,SSPF.BK,Sala @ Sathorn Property Fund Ord,Unknown,SET
+TH,SSPF.BK,Sala @ Sathorn Property Fund,Unknown,SET
 TH,STEG19.BK,Singapore Technologies Engineering Ltd,Unknown,SET
 TH,STM03.BK,STMicroelectronics N.V.,Unknown,SET
 TH,SUNGROW80.BK,"Sungrow Power Supply Co., Ltd.",Unknown,SET
 TH,SUNNY80.BK,Sunny Optical Technology (Group) Company Limited,Unknown,SET
-TH,SUPEREIF.BK,SUPER ENERGY POWER PLANT INFRASTRUCTURE,Unknown,SET
+TH,SUPEREIF.BK,Super Energy Power Plant Infrastructure Fund,Unknown,SET
 TH,SUSHI23.BK,Food & Life Companies Ltd.,Unknown,SET
 TH,SYM03.BK,Symbotic Inc.,Unknown,SET
 TH,SYM23.BK,Symbotic Inc.,Unknown,SET
@@ -3869,9 +3871,9 @@ TH,TENCENT80.BK,Tencent Holdings Limited,Unknown,SET
 TH,TER01.BK,"Teradyne, Inc.",Unknown,SET
 TH,TER23.BK,"Teradyne, Inc.",Unknown,SET
 TH,TER80.BK,"Teradyne, Inc.",Unknown,SET
-TH,TFFIF.BK,THAILAND FUTURE,Unknown,SET
+TH,TFFIF.BK,Thailand Future Fund,Unknown,SET
 TH,TME23.BK,Tencent Music Entertainment Group,Unknown,SET
-TH,TNPF.BK,Trinity Freehold & Leasehold PRP Fund,Unknown,SET
+TH,TNPF.BK,Trinity Freehold and Leasehold Property Fund,Unknown,SET
 TH,TONGFU23.BK,"Tongfu Microelectronics Co.,Ltd",Unknown,SET
 TH,TOTO80.BK,TOTO LTD.,Unknown,SET
 TH,TOYOTA80.BK,Toyota Motor Corporation,Unknown,SET
@@ -3884,7 +3886,7 @@ TH,TSEMI80.BK,Tower Semiconductor Ltd.,Unknown,SET
 TH,TSLA03.BK,"Tesla, Inc.",Unknown,SET
 TH,TSLA23.BK,"Tesla, Inc.",Unknown,SET
 TH,TSLA80.BK,"Tesla, Inc.",Unknown,SET
-TH,TTLPF.BK,Talaad Thai Leasehold Property Ord,Unknown,SET
+TH,TTLPF.BK,Talaad Thai Leasehold Property Fund,Unknown,SET
 TH,TTMI80.BK,"TTM Technologies, Inc.",Unknown,SET
 TH,TXN03.BK,Texas Instruments Incorporated,Unknown,SET
 TH,UBER06.BK,"Uber Technologies, Inc.",Unknown,SET
